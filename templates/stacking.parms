@@ -1,0 +1,81 @@
+{
+    "paths": {
+        "input": "../data/pairs",
+        "output": "../results/run_001",
+        "existing_result": null,
+        "los_file": "slave/geocoded/los_displacement.tif",
+        "pair_list": null,
+        "max_days": null
+    },
+    "alignment": {
+        "enabled": true,
+        "max_pixels": 100000000
+    },
+    "stacking": {
+        "enabled": true,
+        "method": "robust_stack",
+        "min_pairs": null,
+        "min_fraction": 0.5
+    },
+    "reference": {
+        "enabled": true,
+        "box": null,
+        "exclude_boxes": [],
+        "reference_samples": 250000,
+        "min_reference": 10,
+        "ref_strides": [
+            7,
+            5,
+            3
+        ],
+        "ref_radii_px": [
+            10,
+            20
+        ],
+        "ref_valid": 0.9,
+        "ref_speed": 5,
+        "ref_rms": 6,
+        "ref_half_speed": 20,
+        "max_ref_reject": 0.2,
+        "block": 9,
+        "min_points": 6,
+        "min_blocks": 6,
+        "local_trend": 2,
+        "neighbor_med": 9,
+        "neighbor_p85": 20,
+        "support_valid": 0.7,
+        "support_fraction": 0.65,
+        "holdout_interval": 5,
+        "min_pair_blocks": 3
+    },
+    "robust": {
+        "reject_outliers": true,
+        "outlier_sigma": 3.5,
+        "min_clip_n": 5,
+        "huber_k": 1.5,
+        "min_scale": 2,
+        "iterations": 12,
+        "tol": 0.01
+    },
+    "layover": {
+        "enabled": false,
+        "dem": null,
+        "geometry": "orbit",
+        "res": null,
+        "incidence": null,
+        "heading": null,
+        "side": null
+    },
+    "visualization": {
+        "enabled": true,
+        "velocity_limit": 100,
+        "velocity_cmap": "jet_r",
+        "rmse_limit": 200,
+        "rmse_cmap": "viridis",
+        "dpi": 220
+    },
+    "runtime": {
+        "threads": 4,
+        "cache_mb": 128
+    }
+}

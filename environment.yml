@@ -1,0 +1,10 @@
+name: stacking
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy=2.0
+  - numba=0.60
+  - rasterio=1.4
+  - matplotlib-base=3.9
